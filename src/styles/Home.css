@@ -1,0 +1,98 @@
+.home-container { 
+    margin-top: 80px;
+    padding: 2rem;
+    min-height: calc(100vh - 140px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f6f6f6;
+    font-family: "Poppins", sans-serif;
+}
+
+/* === Bloc principal (texte + image) === */
+.home-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 3rem;
+    flex-wrap: wrap;
+    max-width: 1000px;
+}
+
+/* === Bloc texte à gauche === */
+.home-text-block {
+    flex: 1;
+    text-align: left;
+}
+
+.intro-title {
+    color: #555;
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+}
+
+.intro-name {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #222;
+}
+
+.highlight {
+    color: #6fa94a;
+}
+
+.highlight2 {
+    color: #7ba45a;
+}
+
+.intro-job {
+    font-size: 1.3rem;
+    font-weight: 500;
+    margin-top: 0.5rem;
+    margin-bottom: 1.5rem;
+    color: #333;
+}
+
+.intro-desc {
+    color: #555;
+    line-height: 1.6;
+    max-width: 450px;
+}
+
+/* === Image ronde à droite === */
+.home-image-circle {
+    background-color: #a9d18e;
+    border-radius: 50%;
+    width: 360px;
+    height: 360px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.home-photo {
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* === Bouton === */
+.btn-projects {
+    background-color: #7ba45a;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 0.9rem 2rem;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 1.5rem;
+    transition: all 0.3s ease;
+}
+
+.btn-projects:hover {
+    background-color: #6fa94a;
+    transform: translateY(-3px);
+}

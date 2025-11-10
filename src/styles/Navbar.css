@@ -1,0 +1,60 @@
+/* === Barre de navigation élégante et FIXE === */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    display: flex;
+    justify-content: flex-start; /* déplacer les éléments vers la gauche */
+    align-items: center;
+    padding: 1.2rem 4rem;
+    background-color: #7ba45a;
+    color: white;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    gap: 45rem; /* espace entre logo, liens et bouton */
+}
+
+/* === Logo === */
+.navbar-logo {
+    font-weight: 600;
+    font-size: 1.5rem;
+    letter-spacing: 1px;
+    margin-right: 3rem; /* un peu d'espace après le logo */
+}
+
+/* === Liens === */
+.navbar-links {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 2rem; /* espace entre les liens */
+}
+
+.navbar-links li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1.1rem;
+    transition: color 0.3s ease;
+}
+
+/* === Bouton de déconnexion === */
+.logout-btn {
+    background-color: #597031;
+    border: none;
+    padding: 0.6rem 1.2rem;
+    border-radius: 12px;
+    color: #fff;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 1.05rem;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    margin-left: 2rem; /* espace entre les liens et le bouton */
+}
+
+.logout-btn:hover {
+    background-color: #9fd84a9c;
+    transform: translateY(-2px);
+}
+

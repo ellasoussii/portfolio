@@ -1,0 +1,41 @@
+/* === 🌿 Footer élégant et minimaliste === */
+.footer {
+  background-color: #ffffff;
+  border-top: 1px solid #e0e0e0;
+  padding: 1.2rem 0 1.5rem;
+  text-align: center;
+  color: #555;
+  font-family: "Poppins", sans-serif;
+  font-size: 0.9rem;
+  width: 100%;
+  box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.03);
+  position: relative;
+  bottom: 0;
+}
+
+
+/* === Texte principal === */
+.footer p {
+  margin: 0;
+  font-weight: 500;
+  color: #444;
+}
+
+/* === Liens sociaux === */
+.social-links {
+  margin-top: 0.6rem;
+}
+
+.social-links a {
+  margin: 0 10px;
+  color: #7ba45a;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.social-links a:hover {
+  color: #5e8a41;
+  text-decoration: underline;
+}
+

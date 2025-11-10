@@ -1,0 +1,37 @@
+.projects-container {
+  padding: 2rem;
+  margin-top: 6rem; /* laisse de la place sous la navbar */
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.projects-container h1 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: #7ba45a;
+}
+
+.projects-filters {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem; /* espace vertical entre filtres et cartes */
+}
+
+.projects-filters input,
+.projects-filters select {
+  padding: 0.6rem 1rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  flex: 1;
+}
+
+/* === Grid avec hauteur uniforme === */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  grid-auto-rows: 1fr; /* toutes les lignes ont la même hauteur */
+  gap: 2rem;
+}
